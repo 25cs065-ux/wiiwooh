@@ -85,6 +85,7 @@ GitHub fills this in automatically from the template:
 
 ```md
 Issue : #<issue_number>
+```
 
 - If the first line of your description is correct, the bot comments **"Valid PR"**.
 <!-- 
