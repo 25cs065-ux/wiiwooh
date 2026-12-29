@@ -73,9 +73,9 @@ Failure to follow these **will result in points not being awarded**, even if the
 - ✅ The PR title is **clear and relevant**.
 - ✅ The **first line of the PR description is exactly**:
   ```
-  **Issue :** #<issue_number>
+  Issue : #<issue_number>
   ```
-  The `#` is mandatory. Example: `**Issue :** #62`
+  The `#` is mandatory. Example: `Issue : #62`
 - ✅ UI, game and design PRs include **screenshots, a GIF or a short screen recording**.
 - ✅ Assets and code are **your own work or CC0/MIT-compatible**, with the source and licence listed. **No Nintendo or Wii assets, names or logos.**
 
